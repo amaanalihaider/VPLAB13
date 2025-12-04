@@ -1,0 +1,72 @@
+@model Housing_Management_Client.Models.Book
+
+@{
+    ViewData["Title"] = "Add New Book";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+                <h2 class="mb-0">
+                    <i class="bi bi-plus-circle me-2"></i>Add New Book
+                </h2>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Create" method="post">
+                    <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+                    
+                    <div class="mb-3">
+                        <label asp-for="Title" class="form-label fw-bold">
+                            <i class="bi bi-book me-1"></i>Title
+                        </label>
+                        <input asp-for="Title" class="form-control form-control-lg" placeholder="Enter book title" />
+                        <span asp-validation-for="Title" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Author" class="form-label fw-bold">
+                            <i class="bi bi-person me-1"></i>Author
+                        </label>
+                        <input asp-for="Author" class="form-control form-control-lg" placeholder="Enter author name" />
+                        <span asp-validation-for="Author" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Price" class="form-label fw-bold">
+                                <i class="bi bi-currency-dollar me-1"></i>Price
+                            </label>
+                            <div class="input-group input-group-lg">
+                                <span class="input-group-text">$</span>
+                                <input asp-for="Price" class="form-control" placeholder="0.00" step="0.01" />
+                            </div>
+                            <span asp-validation-for="Price" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="PublishedDate" class="form-label fw-bold">
+                                <i class="bi bi-calendar-event me-1"></i>Published Date
+                            </label>
+                            <input asp-for="PublishedDate" class="form-control form-control-lg" type="date" />
+                            <span asp-validation-for="PublishedDate" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+                        <a asp-action="Index" class="btn btn-secondary btn-lg">
+                            <i class="bi bi-x-circle me-1"></i>Cancel
+                        </a>
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="bi bi-check-circle me-1"></i>Create Book
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

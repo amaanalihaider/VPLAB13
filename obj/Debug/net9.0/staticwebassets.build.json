@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "6Af6gySx8gwCVd5y1Jba7alIIkYEyBzME3mBfcVOq4A=",
+  "Source": "Housing_Management_Client",
+  "BasePath": "_content/Housing_Management_Client",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Housing_Management_Client/wwwroot",
+      "Source": "Housing_Management_Client",
+      "ContentRoot": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/",
+      "BasePath": "_content/Housing_Management_Client",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/syedamaanalihaider/Desktop/MVC/obj/Debug/net9.0/compressed/jlvhf7r4ug-fg4bisn2om.gz",
+      "SourceId": "Housing_Management_Client",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/syedamaanalihaider/Desktop/MVC/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/Housing_Management_Client",
+      "RelativePath": "css/site#[.{fingerprint=fg4bisn2om}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/css/site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "lp9d0a3p8r",
+      "Integrity": "aUo5+JYlqJ95nhybge/zziIBI3BXE040g9sjWoLbL9M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/css/site.css"
+    },
+    {
+      "Identity": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/css/site.css",
+      "SourceId": "Housing_Management_Client",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/",
+      "BasePath": "_content/Housing_Management_Client",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fg4bisn2om",
+      "Integrity": "Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/site.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "/Users/syedamaanalihaider/Desktop/MVC/obj/Debug/net9.0/compressed/jlvhf7r4ug-fg4bisn2om.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000916590284"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1090"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aUo5+JYlqJ95nhybge/zziIBI3BXE040g9sjWoLbL9M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 04:51:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3101"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 04:51:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "/Users/syedamaanalihaider/Desktop/MVC/obj/Debug/net9.0/compressed/jlvhf7r4ug-fg4bisn2om.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1090"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aUo5+JYlqJ95nhybge/zziIBI3BXE040g9sjWoLbL9M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 04:51:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aUo5+JYlqJ95nhybge/zziIBI3BXE040g9sjWoLbL9M="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.fg4bisn2om.css",
+      "AssetFile": "/Users/syedamaanalihaider/Desktop/MVC/obj/Debug/net9.0/compressed/jlvhf7r4ug-fg4bisn2om.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000916590284"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1090"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aUo5+JYlqJ95nhybge/zziIBI3BXE040g9sjWoLbL9M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 04:51:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fg4bisn2om"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.fg4bisn2om.css",
+      "AssetFile": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3101"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 04:51:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fg4bisn2om"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Tx1mFeDdWIIMDh9eXLUHhvZw2kq8Mr/JwQKDwYpv180="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.fg4bisn2om.css.gz",
+      "AssetFile": "/Users/syedamaanalihaider/Desktop/MVC/obj/Debug/net9.0/compressed/jlvhf7r4ug-fg4bisn2om.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1090"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aUo5+JYlqJ95nhybge/zziIBI3BXE040g9sjWoLbL9M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 04 Dec 2025 04:51:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fg4bisn2om"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aUo5+JYlqJ95nhybge/zziIBI3BXE040g9sjWoLbL9M="
+        }
+      ]
+    }
+  ]
+}

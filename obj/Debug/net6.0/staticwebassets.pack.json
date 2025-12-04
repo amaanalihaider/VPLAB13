@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/syedamaanalihaider/Desktop/MVC/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "obj/Debug/net6.0/staticwebassets/msbuild.Housing_Management_Client.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net6.0/staticwebassets/msbuild.Housing_Management_Client.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net6.0/staticwebassets/msbuild.build.Housing_Management_Client.props",
+      "PackagePath": "build\\Housing_Management_Client.props"
+    },
+    {
+      "Id": "obj/Debug/net6.0/staticwebassets/msbuild.buildMultiTargeting.Housing_Management_Client.props",
+      "PackagePath": "buildMultiTargeting\\Housing_Management_Client.props"
+    },
+    {
+      "Id": "obj/Debug/net6.0/staticwebassets/msbuild.buildTransitive.Housing_Management_Client.props",
+      "PackagePath": "buildTransitive\\Housing_Management_Client.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
